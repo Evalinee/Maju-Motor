@@ -1,4 +1,4 @@
-# 🏍️ Maju Motor — Web Aplikasi Jual Beli Motor Online
+# Web Aplikasi Jual Beli Motor Online
 
 **Maju Motor** adalah aplikasi web berbasis **Laravel** yang dikembangkan untuk meningkatkan layanan showroom dengan menyediakan sistem **jual beli motor secara online**.  
 Platform ini memudahkan pengguna dalam menelusuri, memilih, dan membeli motor tanpa harus datang langsung ke showroom.
@@ -11,18 +11,18 @@ Platform ini memudahkan pengguna dalam menelusuri, memilih, dan membeli motor ta
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
-- 🏍️ **Katalog Motor Online** — Pengguna dapat melihat daftar motor lengkap dengan harga, deskripsi, dan stok.
-- 🛒 **Keranjang Belanja Dinamis** — Tambah dan hapus motor secara real-time dengan tampilan drawer kanan modern.
-- 💳 **Checkout & Pemesanan** — Fitur untuk melakukan pemesanan motor dengan ringkasan total harga.
-- 🔐 **Autentikasi Pengguna** — Sistem login, register, dan lupa password berbasis Laravel Auth.
-- ⚙️ **Dashboard Admin** — Kelola data motor, pesanan, dan pengguna.
-- 📱 **Desain Responsif** — Tampilan modern dan responsif, nyaman diakses lewat smartphone maupun desktop.
+- **Katalog Motor Online** — Pengguna dapat melihat daftar motor lengkap dengan harga, deskripsi, dan stok.
+- **Keranjang Belanja Dinamis** — Tambah dan hapus motor secara real-time dengan tampilan drawer kanan modern.
+- **Checkout & Pemesanan** — Fitur untuk melakukan pemesanan motor dengan ringkasan total harga.
+- **Autentikasi Pengguna** — Sistem login, register, dan lupa password berbasis Laravel Auth.
+- **Dashboard Admin** — Kelola data motor, pesanan, dan pengguna.
+- **Desain Responsif** — Tampilan modern dan responsif, nyaman diakses lewat smartphone maupun desktop.
 
 ---
 
-## 🧰 Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 | Komponen | Teknologi |
 |-----------|------------|
@@ -35,7 +35,7 @@ Platform ini memudahkan pengguna dalam menelusuri, memilih, dan membeli motor ta
 
 ---
 
-## ⚙️ Cara Instalasi
+## Cara Instalasi
 
 1. **Clone repositori ini**
    ```bash
@@ -57,7 +57,7 @@ Platform ini memudahkan pengguna dalam menelusuri, memilih, dan membeli motor ta
 7. **Jalankan server**
    php artisan serve
 
-## 📸 Cuplikan Tampilan (Preview)
+## Cuplikan Tampilan (Preview)
 
 <img width="1894" height="869" alt="image" src="https://github.com/user-attachments/assets/db06b66c-6809-4c3e-96c4-ea0e93bbf05c" />
 
