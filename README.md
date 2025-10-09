@@ -45,16 +45,16 @@ Platform ini memudahkan pengguna dalam menelusuri, memilih, dan membeli motor ta
    - composer install
    - npm install && npm run dev
 3. **Konfigurasi environment**
-   1. Duplikat file .env.example menjadi .env
-   2. Atur koneksi database:
+   Duplikat file .env.example menjadi .env
+   Atur koneksi database:
       - DB_DATABASE=majumotor
       - DB_USERNAME=root
       - DB_PASSWORD=
-4. **Generate key aplikasi**
+5. **Generate key aplikasi**
    php artisan key:generate
-5. **Migrasi & seeding database**
+6. **Migrasi & seeding database**
    php artisan migrate --seed
-6. **Jalankan server**
+7. **Jalankan server**
    php artisan serve
 
 ## 📸 Cuplikan Tampilan (Preview)
